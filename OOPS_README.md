@@ -1,6 +1,5 @@
-# 🚀 Java OOP Concepts – Simple & Highlighted Version
+# 🚀 Java OOP Concepts
 
-This file explains the **4 Pillars of OOP** in a simple way using `What`, `Why`, `When`, `Where`, and `How` format. Each section includes a real-life-style **example**.
 
 ---
 
